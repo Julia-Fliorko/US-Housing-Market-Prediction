@@ -1,0 +1,29 @@
+# Jupyter notebook checkpoints
+**/.ipynb_checkpoints/
+
+# Data files (raw and processed)
+02 Data/Original Data/*.csv
+02 Data/Clean Data/*.pkl
+*.json
+
+# Visualization image outputs
+04 Analysis/Visualizations/*.png
+
+# VS Code settings (optional, if you use VS Code)
+.vscode/
+
+# System/OS files
+.DS_Store
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# Environment and dependency folders (add your venv folder name if it's local)
+env/
+venv/
+.venv/
+
+# Jupyter runtime
+.ipynb_checkpoints/
