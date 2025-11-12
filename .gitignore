@@ -3,8 +3,6 @@
 
 # Data files (raw and processed)
 02 Data/Original Data/*.csv
-02 Data/Clean Data/*.pkl
-*.json
 
 # Visualization image outputs
 04 Analysis/Visualizations/*.png
@@ -27,3 +25,6 @@ venv/
 
 # Jupyter runtime
 .ipynb_checkpoints/
+
+#Tableau
+Tableau/*twbr
