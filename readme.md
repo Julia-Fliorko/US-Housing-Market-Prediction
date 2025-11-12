@@ -51,7 +51,7 @@ Through a mix of **Python-based analytics** and **Tableau dashboards**, it quant
 ---
 
 ## 🌎 Dashboards  
-Explore the interactive story on **[Tableau Public →](https://public.tableau.com/)**  
+Explore the interactive story on **[Tableau Public →](https://www.linkedin.com/in/yuliia-fliorko/)**  
 *(link your published Tableau project here)*  
 
 ---
