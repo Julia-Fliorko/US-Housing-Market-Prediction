@@ -58,16 +58,16 @@ Explore the interactive story on **[Tableau Public →](https://public.tableau.c
 
 ## 📂 Repository Structure  
 
-├── data/ # Raw & cleaned datasets
-├── notebooks/
-│ ├── 01_data_cleaning.ipynb
-│ ├── 02_eda.ipynb
-│ ├── 03_regression.ipynb
-│ ├── 04_clustering.ipynb
-│ └── 05_time_series.ipynb
-├── visuals/ # Exported figures & charts
-├── tableau/ # Packaged Tableau dashboards
-└── README.md
+- ├── data/ # Raw & cleaned datasets
+- ├── notebooks/
+- │ ├── 01_data_cleaning.ipynb
+- │ ├── 02_eda.ipynb
+- │ ├── 03_regression.ipynb
+- │ ├── 04_clustering.ipynb
+- │ └── 05_time_series.ipynb
+- ├── visuals/ # Exported figures & charts
+- ├── tableau/ # Packaged Tableau dashboards
+- └── README.md
 
 
 ---
