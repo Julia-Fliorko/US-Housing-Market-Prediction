@@ -74,4 +74,4 @@ Explore the interactive story on **[Tableau Public →](https://www.linkedin.com
 ## 🧩 Author  
 **Yuliia Fliorko**  
 📍 *Data Analyst | M.S. Data Science @ Boston University*  
-💼 [LinkedIn](https://public.tableau.com/app/profile/yuliia.fliorko/viz/Story_17629093650820/WhatMakesHousePrice) | [Tableau Story Board](https://www.linkedin.com/in/yuliia-fliorko/) | [Portfolio](#)
+💼 [LinkedIn](https://www.linkedin.com/in/yuliia-fliorko/) | [Tableau Story Board](https://public.tableau.com/app/profile/yuliia.fliorko/viz/Story_17629093650820/WhatMakesHousePrice)| [Portfolio](https://julia-fliorko.github.io/)
