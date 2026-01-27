@@ -58,7 +58,7 @@ Explore the interactive story on **[Tableau Public →](https://www.linkedin.com
 
 
 ## 📈 Results Summary  
-- **R² = 0.40** — Linear regression shows strong explanatory power for size → price.  
+- **R² = 0.40** — Linear regression shows explanatory power for size → price.  
 - **K-Means (k=3)** — Segmented markets into affordable, mid-tier, and luxury zones.  
 - **ADF test:** Texas population growth series non-stationary; differencing achieved stability.  
 
