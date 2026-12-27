@@ -43,7 +43,7 @@ Through a mix of **Python-based analytics** and **Tableau dashboards**, it quant
 ---
 
 ## 📊 Key Insights  
-- **Home size** explains ~40% of price variation — the strongest single predictor.  
+- **Home size** explains ~20% of price variation nationwide (46% in Texas) — the strongest single predictor.  
 - **Regional patterns** show West & Northeast dominate the high-price spectrum.  
 - **Clustering** identifies three natural affordability tiers (low, mid, high).  
 - **Population growth** in Texas aligns closely with rising property values.  
@@ -58,7 +58,7 @@ Explore the interactive story on **[Tableau Public →](https://www.linkedin.com
 
 
 ## 📈 Results Summary  
-- **R² = 0.40** — Linear regression shows explanatory power for size → price.  
+- **R² = 0.20 nationwide, 0.38 in the South, 0.39 in Houston, 0.46 in Texas** — Linear regression of log price on house size.  
 - **K-Means (k=3)** — Segmented markets into affordable, mid-tier, and luxury zones.  
 - **ADF test:** Texas population growth series non-stationary; differencing achieved stability.  
 
